@@ -1,6 +1,6 @@
 # Jordan Truong
 
-**AI Engineer · Specification-Driven Developer · Agent Orchestrator**
+**AI Engineer · Agentic Developer · Agent Orchestrator**
 
 I don't write code line by line — I architect systems and deploy AI agents to build them. 14 years in technical operations taught me what tools actually get used. Now I build AI that solves real problems.
 
