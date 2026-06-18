@@ -2,7 +2,7 @@
 
 **AI Engineer · Agentic Developer · Agent Orchestrator**
 
-I don't write code line by line — I architect systems and deploy AI agents to build them. 14 years in technical operations taught me what tools actually get used. Now I build AI that solves real problems.
+I don't write code line by line — I architect systems and deploy AI agents to build them. Years running real operations — salon management, IT, now healthcare RCM — taught me what tools actually get used. Now I build AI that solves real problems.
 
 ---
 
@@ -13,7 +13,7 @@ I don't write code line by line — I architect systems and deploy AI agents to 
 | [**RAG Agent**](https://github.com/bludragon-ai/rag-agent) | Upload docs → ask questions → get cited answers | Python · LangChain · ChromaDB · Streamlit |
 | [**SQL Agent**](https://github.com/bludragon-ai/sql-agent) | Query databases in plain English | Python · LangChain · SQLite · Streamlit |
 | [**Email Agent**](https://github.com/bludragon-ai/email-agent) | AI email triage, priority scoring, smart replies | Python · LangChain · Streamlit |
-| [**ACES Aid**](https://github.com/bludragon-ai) | Operational intelligence platform — 162 troubleshooting flows, used on live calls | HTML · JS · Fuse.js |
+| **ACES Aid** | Operational intelligence platform — 162 troubleshooting flows, used on live calls | HTML · JS · Fuse.js |
 
 ---
 
@@ -32,4 +32,4 @@ Specify → Orchestrate → Validate → Ship
 ## 📫 Connect
 
 - 📧 Jordan@bluprintsolutions.net
-- 💼 [LinkedIn](#)
+- 💼 [LinkedIn](https://www.linkedin.com/in/jordan-truong-ai)
