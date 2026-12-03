@@ -1,35 +1,19 @@
 # Jordan Truong
 
-**AI Engineer · Agentic Developer · Agent Orchestrator**
+**Founder, Blu Print Solutions**
 
-I don't write code line by line — I architect systems and deploy AI agents to build them. Years running real operations — salon management, IT, now healthcare RCM — taught me what tools actually get used. Now I build AI that solves real problems.
+I build AI tools for the people who have to use them. At an enterprise BPO I started on the phones,
+then built two internal tools the floor adopted: one for telecom, used by 40+ agents on all three
+shifts, and one for healthcare billing, adopted on every shift under HIPAA.
 
----
+[jordantruong.com](https://jordantruong.com) · [LinkedIn](https://www.linkedin.com/in/jordan-truong-ai)
 
-## 🔥 Featured Projects
+## Open source
 
-| Project | What It Does | Stack |
-|---------|-------------|-------|
-| [**RAG Agent**](https://github.com/bludragon-ai/rag-agent) | Upload docs → ask questions → get cited answers | Python · LangChain · ChromaDB · Streamlit |
-| [**SQL Agent**](https://github.com/bludragon-ai/sql-agent) | Query databases in plain English | Python · LangChain · SQLite · Streamlit |
-| [**Email Agent**](https://github.com/bludragon-ai/email-agent) | AI email triage, priority scoring, smart replies | Python · LangChain · Streamlit |
-| **ACES Aid** | Operational intelligence platform — 162 troubleshooting flows, used on live calls | HTML · JS · Fuse.js |
-
----
-
-## 🛠 How I Work
-
-```
-Specify → Orchestrate → Validate → Ship
-```
-
-1. **Specify** — Define exactly what needs to be built from real-world domain expertise
-2. **Orchestrate** — Deploy AI agents to execute against the specification
-3. **Validate** — If it doesn't survive a live production workflow, it doesn't ship
-
----
-
-## 📫 Connect
-
-- 📧 Jordan@bluprintsolutions.net
-- 💼 [LinkedIn](https://www.linkedin.com/in/jordan-truong-ai)
+| Project | What it is | Proof |
+|---|---|---|
+| [**all41n14lla**](https://github.com/bludragon-ai/all41n14lla) | Memory server for AI agents. Markdown on your disk, speaks MCP. Works with Claude Code, Codex and Gemini CLI. | On PyPI, MIT, tests run in CI |
+| [**eve**](https://github.com/bludragon-ai/eve) | Eval harness for LLM and agent outputs. 11 offline assertion types, a pluggable judge, and a CI gate that fails on regression. | MIT |
+| [**rae**](https://github.com/bludragon-ai/rae) | RAG agent: upload documents, ask questions, get cited answers. | |
+| [**quinn**](https://github.com/bludragon-ai/quinn) | SQL agent: ask a database questions in English. | |
+| [**mira**](https://github.com/bludragon-ai/mira) | Email agent: triage, summarize, draft replies. | |
