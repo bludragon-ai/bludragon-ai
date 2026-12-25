@@ -32,9 +32,9 @@ AI Engineer, Agent Systems · Founder. I build the harness around AI agents: rul
 ### About
 
 - now: building Blu Print Solutions, my own AI company
-- Dec 2026: **all41n14lla**, memory server for AI agents, free on PyPI
 - 2026: **Triage**, healthcare billing tool I built, adopted on every shift
 - Jul 2026: **eve**, evals that fail the build when a passing answer breaks
+- Apr 2026: **all41n14lla**, memory server for AI agents, free on PyPI
 - 2026: **ACES Aid**, telecom tool I built, used by 40+ reps on 3 shifts
 - 2024 to 2026: took support calls at a call center
 - 2023 to 2024: service desk for 1,000+ franchise locations
