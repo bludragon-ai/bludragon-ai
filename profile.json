@@ -20,7 +20,7 @@
   },
   "log": [
     {"name": "(HEAD -> main)", "text": "building Blu Print Solutions, my own AI company", "when": "now"},
-    {"name": "all41n14lla:", "text": "memory server for AI agents, v0.2.3 on PyPI", "when": "Dec 2026"},
+    {"name": "all41n14lla:", "text": "memory server for AI agents, free on PyPI", "when": "Dec 2026"},
     {"name": "Triage:", "text": "healthcare billing tool I built, adopted on every shift", "when": "2026", "side": true},
     {"name": "eve:", "text": "evals that fail the build when a passing answer breaks", "when": "Jul 2026"},
     {"name": "ACES Aid:", "text": "telecom tool I built, used by 40+ reps on 3 shifts", "when": "2026", "side": true},

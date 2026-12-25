@@ -32,7 +32,7 @@ Agent Harness Engineer and Founder. I build the harness around AI agents: rules,
 ### About
 
 - now: building Blu Print Solutions, my own AI company
-- Dec 2026: **all41n14lla**, memory server for AI agents, v0.2.3 on PyPI
+- Dec 2026: **all41n14lla**, memory server for AI agents, free on PyPI
 - 2026: **Triage**, healthcare billing tool I built, adopted on every shift
 - Jul 2026: **eve**, evals that fail the build when a passing answer breaks
 - 2026: **ACES Aid**, telecom tool I built, used by 40+ reps on 3 shifts
