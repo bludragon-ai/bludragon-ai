@@ -2,9 +2,9 @@
   "name": "Jordan Truong",
   "pixel_name": "JORDAN TRUONG",
   "look": "bone",
-  "role": "Agent Harness Engineer and Founder",
+  "role": "AI Engineer, Agent Systems · Founder",
   "tagline": "I build the harness around AI agents: rules, memory, evals and approval gates.",
-  "open_to": "Open to Agent Harness Engineer and AI Engineer roles",
+  "open_to": "Open to AI Engineer and Forward Deployed Engineer roles",
   "where": "Phoenix, remote, open to relocating",
   "start": [
     {"name": "resume", "label": "Résumé", "shown": "opens as a PDF", "url": "https://jordantruong.com/Jordan_Truong_Resume.pdf"},
