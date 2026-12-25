@@ -1,19 +1,69 @@
-# Jordan Truong
+<p><a href="https://jordantruong.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/hero-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/hero-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" alt="Jordan Truong. Agent Harness Engineer and Founder. I build the harness around AI agents: rules, memory, evals and approval gates. Open to Agent Harness Engineer and AI Engineer roles. Phoenix, remote, open to relocating. The whole page is also plain text, at the end." width="100%" align="top"></picture></a></p>
 
-**Founder, Blu Print Solutions**
+<p><a href="https://jordantruong.com/Jordan_Truong_Resume.pdf"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/start-resume-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/start-resume-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/start-resume-dark.svg"><img src="assets/start-resume-light.svg" alt="Résumé: opens as a PDF" width="33.33%" align="top"></picture></a><a href="https://jordantruong.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/start-com-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/start-com-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/start-com-dark.svg"><img src="assets/start-com-light.svg" alt="Live demos: jordantruong.com" width="33.33%" align="top"></picture></a><a href="https://www.linkedin.com/in/jordan-truong-ai"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/start-linkedin-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/start-linkedin-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/start-linkedin-dark.svg"><img src="assets/start-linkedin-light.svg" alt="LinkedIn: in/jordan-truong-ai" width="33.33%" align="top"></picture></a></p>
 
-I build AI tools for the people who have to use them. At an enterprise BPO I started on the phones,
-then built two internal tools the floor adopted: one for telecom, used by 40+ agents on all three
-shifts, and one for healthcare billing, adopted on every shift under HIPAA.
+<p><a href="https://jordantruong.com/about-me"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/about-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/about-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg"><img src="assets/about-light.svg" alt="About: work history from 2010 to now. It is a list in the plain text at the end of this page." width="100%" align="top"></picture></a></p>
 
-[jordantruong.com](https://jordantruong.com) · [LinkedIn](https://www.linkedin.com/in/jordan-truong-ai)
+<p><a href="https://github.com/bludragon-ai?tab=repositories"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/projects-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/projects-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" alt="Projects: all public repositories" width="100%" align="top"></picture></a></p>
 
-## Open source
+<p><a href="https://github.com/bludragon-ai/all41n14lla"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/project-all41n14lla-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/project-all41n14lla-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/project-all41n14lla-dark.svg"><img src="assets/project-all41n14lla-light.svg" alt="all41n14lla. Memory for AI agents in Markdown, on your own disk. An MCP server for Claude Code, Codex and Gemini CLI. pip install all41n14lla. Python, MIT, PyPI, tests in CI." width="50%" align="top"></picture></a><a href="https://github.com/bludragon-ai/eve"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/project-eve-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/project-eve-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/project-eve-dark.svg"><img src="assets/project-eve-light.svg" alt="eve. Tests for AI answers: 11 offline checks, an optional model judge, and CI that fails when a case regresses. npm run eval. TypeScript, MIT, runs with no key." width="50%" align="top"></picture></a></p>
 
-| Project | What it is | Proof |
-|---|---|---|
-| [**all41n14lla**](https://github.com/bludragon-ai/all41n14lla) | Memory server for AI agents. Markdown on your disk, speaks MCP. Works with Claude Code, Codex and Gemini CLI. | On PyPI, MIT, tests run in CI |
-| [**eve**](https://github.com/bludragon-ai/eve) | Eval harness for LLM and agent outputs. 11 offline assertion types, a pluggable judge, and a CI gate that fails on regression. | MIT |
-| [**rae**](https://github.com/bludragon-ai/rae) | RAG agent: upload documents, ask questions, get cited answers. | |
-| [**quinn**](https://github.com/bludragon-ai/quinn) | SQL agent: ask a database questions in English. | |
-| [**mira**](https://github.com/bludragon-ai/mira) | Email agent: triage, summarize, draft replies. | |
+<p><a href="https://github.com/bludragon-ai/rae"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/project-rae-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/project-rae-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/project-rae-dark.svg"><img src="assets/project-rae-light.svg" alt="rae. Upload documents, ask questions, get answers with their source. Python." width="100%" align="top"></picture></a><a href="https://github.com/bludragon-ai/quinn"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/project-quinn-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/project-quinn-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/project-quinn-dark.svg"><img src="assets/project-quinn-light.svg" alt="quinn. Ask a SQLite database questions in plain English. Python." width="100%" align="top"></picture></a><a href="https://github.com/bludragon-ai/mira"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/project-mira-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/project-mira-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/project-mira-dark.svg"><img src="assets/project-mira-light.svg" alt="mira. A demo inbox that sorts email, sums up threads and drafts replies. Python." width="100%" align="top"></picture></a></p>
+
+<p><a href="https://github.com/bludragon-ai?tab=repositories"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/stack-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/stack-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" alt="stack. Python, TypeScript, MCP, LangChain, ChromaDB, Streamlit, SQLite, Docker, CI." width="50%" align="top"></picture></a><a href="https://github.com/bludragon-ai?tab=repositories"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/languages-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/languages-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="languages. Python 88.9%, TypeScript 10.0%, other 1.1%. 5 project repos, 2026-12-24." width="50%" align="top"></picture></a></p>
+
+<p><a href="https://jordantruong.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/links-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/links-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/links-dark.svg"><img src="assets/links-light.svg" alt="Live: what I have shipped" width="100%" align="top"></picture></a></p>
+
+<p><a href="https://pypi.org/project/all41n14lla/"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/link-pypi-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/link-pypi-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/link-pypi-dark.svg"><img src="assets/link-pypi-light.svg" alt="all41n14lla on PyPI: pip install all41n14lla" width="50%" align="top"></picture></a><a href="https://bluprintsolutions.net"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/link-net-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/link-net-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/link-net-dark.svg"><img src="assets/link-net-light.svg" alt="AI consulting: bluprintsolutions.net" width="50%" align="top"></picture></a><a href="https://bluprintsolutions.shop"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/link-shop-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/link-shop-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/link-shop-dark.svg"><img src="assets/link-shop-light.svg" alt="Done-for-you AI: bluprintsolutions.shop" width="50%" align="top"></picture></a><a href="https://sighback.com"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/link-sigh-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/link-sigh-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/link-sigh-dark.svg"><img src="assets/link-sigh-light.svg" alt="Sigh: say it once: sighback.com" width="50%" align="top"></picture></a></p>
+
+<p><a href="https://github.com/bludragon-ai/bludragon-ai"><picture><source media="(max-width: 600px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 880px) and (prefers-color-scheme:dark)" srcset="assets/footer-small-dark.svg" width="100%"><source media="(max-width: 600px), (min-width: 768px) and (max-width: 880px)" srcset="assets/footer-small-light.svg" width="100%"><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" alt="Source of this page on GitHub" width="100%" align="top"></picture></a></p>
+
+<details>
+<summary>The same page as plain text</summary>
+
+### Jordan Truong
+
+Agent Harness Engineer and Founder. I build the harness around AI agents: rules, memory, evals and approval gates. Open to Agent Harness Engineer and AI Engineer roles. Phoenix, remote, open to relocating.
+
+- Résumé: [opens as a PDF](https://jordantruong.com/Jordan_Truong_Resume.pdf)
+- Live demos: [jordantruong.com](https://jordantruong.com)
+- LinkedIn: [in/jordan-truong-ai](https://www.linkedin.com/in/jordan-truong-ai)
+
+### About
+
+- now: building Blu Print Solutions, my own AI company
+- Dec 2026: **all41n14lla**, memory server for AI agents, v0.2.3 on PyPI
+- 2026: **Triage**, healthcare billing tool I built, adopted on every shift
+- Jul 2026: **eve**, evals that fail the build when a passing answer breaks
+- 2026: **ACES Aid**, telecom tool I built, used by 40+ reps on 3 shifts
+- 2024 to 2026: took support calls at a call center
+- 2023 to 2024: service desk for 1,000+ franchise locations
+- 2022 to 2023: remote IT support, high-volume hardware queue
+- 2010 to 2022: over eleven years running operations as a contractor
+
+### Projects
+
+- [all41n14lla](https://github.com/bludragon-ai/all41n14lla): Memory for AI agents in Markdown, on your own disk. An MCP server for Claude Code, Codex and Gemini CLI. Python, MIT, PyPI, tests in CI. `pip install all41n14lla`
+- [eve](https://github.com/bludragon-ai/eve): Tests for AI answers: 11 offline checks, an optional model judge, and CI that fails when a case regresses. TypeScript, MIT, runs with no key. `npm run eval`
+- [rae](https://github.com/bludragon-ai/rae): Upload documents, ask questions, get answers with their source. Python.
+- [quinn](https://github.com/bludragon-ai/quinn): Ask a SQLite database questions in plain English. Python.
+- [mira](https://github.com/bludragon-ai/mira): A demo inbox that sorts email, sums up threads and drafts replies. Python.
+
+### Stack
+
+Python, TypeScript, MCP, LangChain, ChromaDB, Streamlit, SQLite, Docker, CI
+
+### Languages
+
+Python 88.9%, TypeScript 10.0%, other 1.1% (5 project repos, 2026-12-24)
+
+### Live
+
+- all41n14lla on PyPI: [pip install all41n14lla](https://pypi.org/project/all41n14lla/)
+- AI consulting: [bluprintsolutions.net](https://bluprintsolutions.net)
+- Done-for-you AI: [bluprintsolutions.shop](https://bluprintsolutions.shop)
+- Sigh: say it once: [sighback.com](https://sighback.com)
+
+This page is drawn by [scripts/build_cards.py](scripts/build_cards.py) from [profile.json](profile.json). No trackers, no outside services. Icons: Simple Icons (CC0).
+
+</details>

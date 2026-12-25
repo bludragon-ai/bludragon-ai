@@ -1,0 +1,88 @@
+{
+  "name": "Jordan Truong",
+  "pixel_name": "JORDAN TRUONG",
+  "look": "bone",
+  "role": "Agent Harness Engineer and Founder",
+  "tagline": "I build the harness around AI agents: rules, memory, evals and approval gates.",
+  "open_to": "Open to Agent Harness Engineer and AI Engineer roles",
+  "where": "Phoenix, remote, open to relocating",
+  "start": [
+    {"name": "resume", "label": "Résumé", "shown": "opens as a PDF", "url": "https://jordantruong.com/Jordan_Truong_Resume.pdf"},
+    {"name": "com", "label": "Live demos", "shown": "jordantruong.com", "url": "https://jordantruong.com"},
+    {"name": "linkedin", "label": "LinkedIn", "shown": "in/jordan-truong-ai", "url": "https://www.linkedin.com/in/jordan-truong-ai"}
+  ],
+  "heads": {
+    "about": ["about", "git log --graph", "About: work history from 2010 to now. It is a list in the plain text at the end of this page."],
+    "projects": ["projects", "gh repo list", "Projects: all public repositories"],
+    "stack": ["stack", "ls ~/stack"],
+    "languages": ["languages", "gh api repos/*/languages"],
+    "links": ["live", "ls ~/shipped", "Live: what I have shipped"]
+  },
+  "log": [
+    {"name": "(HEAD -> main)", "text": "building Blu Print Solutions, my own AI company", "when": "now"},
+    {"name": "all41n14lla:", "text": "memory server for AI agents, v0.2.3 on PyPI", "when": "Dec 2026"},
+    {"name": "Triage:", "text": "healthcare billing tool I built, adopted on every shift", "when": "2026", "side": true},
+    {"name": "eve:", "text": "evals that fail the build when a passing answer breaks", "when": "Jul 2026"},
+    {"name": "ACES Aid:", "text": "telecom tool I built, used by 40+ reps on 3 shifts", "when": "2026", "side": true},
+    {"name": "", "text": "took support calls at a call center", "when": "2024 to 2026", "side": true},
+    {"name": "", "text": "service desk for 1,000+ franchise locations", "when": "2023 to 2024"},
+    {"name": "", "text": "remote IT support, high-volume hardware queue", "when": "2022 to 2023"},
+    {"name": "", "text": "over eleven years running operations as a contractor", "when": "2010 to 2022"}
+  ],
+  "projects": [
+    {
+      "name": "all41n14lla",
+      "text": "Memory for AI agents in Markdown, on your own disk. An MCP server for Claude Code, Codex and Gemini CLI.",
+      "command": "pip install all41n14lla",
+      "language": "Python",
+      "tags": ["MIT", "PyPI", "tests in CI"]
+    },
+    {
+      "name": "eve",
+      "text": "Tests for AI answers: 11 offline checks, an optional model judge, and CI that fails when a case regresses.",
+      "command": "npm run eval",
+      "language": "TypeScript",
+      "tags": ["MIT", "runs with no key"]
+    },
+    {
+      "name": "rae",
+      "text": "Upload documents, ask questions, get answers with their source.",
+      "language": "Python"
+    },
+    {
+      "name": "quinn",
+      "text": "Ask a SQLite database questions in plain English.",
+      "language": "Python"
+    },
+    {
+      "name": "mira",
+      "text": "A demo inbox that sorts email, sums up threads and drafts replies.",
+      "language": "Python"
+    }
+  ],
+  "stack": ["Python", "TypeScript", "MCP", "LangChain", "ChromaDB", "Streamlit", "SQLite", "Docker", "CI"],
+  "languages": {
+    "note": "5 project repos, 2026-12-24",
+    "bytes": {
+      "Python": 330318,
+      "TypeScript": 37323,
+      "Makefile": 2326,
+      "Dockerfile": 1732
+    }
+  },
+  "links": [
+    {"name": "pypi", "label": "all41n14lla on PyPI", "shown": "pip install all41n14lla", "url": "https://pypi.org/project/all41n14lla/"},
+    {"name": "net", "label": "AI consulting", "shown": "bluprintsolutions.net", "url": "https://bluprintsolutions.net"},
+    {"name": "shop", "label": "Done-for-you AI", "shown": "bluprintsolutions.shop", "url": "https://bluprintsolutions.shop"},
+    {"name": "sigh", "label": "Sigh: say it once", "shown": "sighback.com", "url": "https://sighback.com"}
+  ],
+  "footer": ["git push origin main", "Writing squares: 100% ({n}/{n}), done.", "Source of this page on GitHub"],
+  "plain": {
+    "summary": "The same page as plain text",
+    "made": "This page is drawn by [scripts/build_cards.py](scripts/build_cards.py) from [profile.json](profile.json). No trackers, no outside services. Icons: Simple Icons (CC0).",
+    "hint": "The whole page is also plain text, at the end."
+  },
+  "github": "https://github.com/bludragon-ai/",
+  "repos": "https://github.com/bludragon-ai?tab=repositories",
+  "source": "https://github.com/bludragon-ai/bludragon-ai"
+}
